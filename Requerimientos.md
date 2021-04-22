@@ -1,3 +1,3 @@
 | Código | Descripción | Usuario | Desarrollador |
-|-------------------------------------------------|
+|----------------|----------------------|-------------------------|-------------------------|
 |RQ01 | Deseo/quiero que la aplicación tenga una pantalla donde pueda parametrizar los horarios base para el personal previamente registrado, estos horarios se deben crear por cargos para ser reutilizados al momento de que llegue una nueva persona a la compañía y no tener que crear otro. La pantalla deberá tener dos campos de hora entrada y hora de salida para un rango de días laborales. | Jair Stiven Rodriguez | Natalia Barreiro |
