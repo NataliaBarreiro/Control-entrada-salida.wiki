@@ -7,4 +7,21 @@
 |RQ05 |Deseo/quiero que la aplicación tenga una pantalla para consultar el personal, los campos para realizar el filtro deben ser, número de identificación y nombre de usuario. El filtro debe funcionar con cualquiera de estos dos campos, si el usuario es encontrado en el repositorio se deben presentar todos los campos en una tabla. Esta tabla que contiene los registros encontrados debe tener al final de cada registro un botón para editar y un botón para eliminar (ver requerimientos de edición y eliminación). | Jair Stiven Rodriguez | Natalia Barreiro |
 |RQ06 |Deseo/quiero que en el momento de dar clic en el botón de edición en un registro de personal en la pantalla de consulta los datos se me presenten en una pantalla para su posterior edición y almacenado lo único que no se podrá actualizar será el número de identificación y la fecha de vinculación a la compañía. | Jair Stiven Rodriguez | Natalia Barreiro |
 |RQ07|Deseo/quiero que al momento de dar clic en el botón de eliminado en un registro del personal de la pantalla de consulta, se deben generar un mensaje de confirmación si deseo eliminar el usuario definitivamente. Si la respuesta es si el usuario debe quedar en un estado retirado. Pero su registro de entrada y salida debe permanecer almacenado en el repositorio (base de datos / otra).| Jair Stiven Rodriguez | Natalia Barreiro |
+|RQ08|Deseo/quiero que la aplicación tenga una pantalla de control de entrada y salida del personal de la compañía. Esta pantalla debe tener un campo de selección si es visitante o personal de la compañía. Si la selección es visitante se debe (ver requerimiento visitante) si no lo es se debe visualizar un campo para ingresar el número de identificación y un botón para validar el estado del documento. de lo contrario si un usuario posee un estado de entrada se deberá dar salida a este, de la misma manera que si posee un estado de salida se deberá dar entrada. Al momento de realizar este evento se debe almacenar fecha y hora (salida y entrada).| Jair Stiven Rodriguez | Natalia Barreiro |
+|RQ09|Deseo/quiero que la aplicación tenga una pantalla de control de entrada y salida para visitantes. Los datos de esta pantalla serán  nombre completo, tipo de identificación,  número de identificación, foto del usuario y nombre del visitante. Si un visitante posee un estado de entrada se deberá dar salida a este, de la misma manera que si posee un estado de salida se deberá dar entrada. Al momento de realizar este evento se debe almacenar fecha y hora (salida y entrada).| Jair Stiven Rodriguez | Natalia Barreiro |
+|RQ10|Deseo/Quiero que la aplicación tenga una pantalla que me permita generar reportes de turnos por persona, reporte de movimiento de visitantes. Los datos de entrada para realizar el filtro serán número de identificación, fecha desde, fecha hasta y un botón de consulta. Si se encuentra un registro se debe presentar la siguiente información.
+ 
+·  	Fecha hora de ingreso
+·  	Fecha hora de salida
+·  	Horas trabajadas
+·  	Horas no trabajadas
 
+Los datos se deben visualizar en una tabla y generar una gráfica del total de horas trabajadas y no trabajas de acuerdo a la fecha inicio y fecha final seleccionada.| Jair Stiven Rodriguez | Natalia Barreiro |
+|RQ11|Se debe generar un registro de entrada/salida por cada momento que el empleado ingrese y se retire de la empresa, el registro correspondiente debe mostrar los siguientes datos en pantalla:
+·  	Nombre completo del empleado.
+·  	Identificación.
+·  	Labor.
+·  	Hora de ingreso.
+·  	Hora de salida.
+Si se desea modificar algún dato, se deberá ingresar únicamente el documento de identificación, se debe pedir la información que se solicita cambiar. Los datos que no se permite modificar es la hora de ingreso y la hora de salida.| Jair Stiven Rodriguez | Natalia Barreiro |
+|RQ12|Se requiere generar una tabla correspondiente de las horas laborales por semana para evidenciar que el empleado cumple con las 48 horas requeridas por la empresa, en el caso de que no se cumplan las 48 horas, se debe evidenciar el motivo por el cual no se cumplieron las horas.| Jair Stiven Rodriguez | Natalia Barreiro |
