@@ -11,17 +11,17 @@
 |RQ09|Deseo/quiero que la aplicación tenga una pantalla de control de entrada y salida para visitantes. Los datos de esta pantalla serán  nombre completo, tipo de identificación,  número de identificación, foto del usuario y nombre del visitante. Si un visitante posee un estado de entrada se deberá dar salida a este, de la misma manera que si posee un estado de salida se deberá dar entrada. Al momento de realizar este evento se debe almacenar fecha y hora (salida y entrada).| Jair Stiven Rodriguez | Natalia Barreiro |
 |RQ10|Deseo/Quiero que la aplicación tenga una pantalla que me permita generar reportes de turnos por persona, reporte de movimiento de visitantes. Los datos de entrada para realizar el filtro serán número de identificación, fecha desde, fecha hasta y un botón de consulta. Si se encuentra un registro se debe presentar la siguiente información.
  
-·  	Fecha hora de ingreso
-·  	Fecha hora de salida
-·  	Horas trabajadas
-·  	Horas no trabajadas
+Fecha hora de ingreso
+Fecha hora de salida
+Horas trabajadas
+Horas no trabajadas
 
 Los datos se deben visualizar en una tabla y generar una gráfica del total de horas trabajadas y no trabajas de acuerdo a la fecha inicio y fecha final seleccionada.| Jair Stiven Rodriguez | Natalia Barreiro |
 |RQ11|Se debe generar un registro de entrada/salida por cada momento que el empleado ingrese y se retire de la empresa, el registro correspondiente debe mostrar los siguientes datos en pantalla:
-·  	Nombre completo del empleado.
-·  	Identificación.
-·  	Labor.
-·  	Hora de ingreso.
-·  	Hora de salida.
+Nombre completo del empleado.
+Identificación.
+Labor.
+Hora de ingreso.
+Hora de salida.
 Si se desea modificar algún dato, se deberá ingresar únicamente el documento de identificación, se debe pedir la información que se solicita cambiar. Los datos que no se permite modificar es la hora de ingreso y la hora de salida.| Jair Stiven Rodriguez | Natalia Barreiro |
 |RQ12|Se requiere generar una tabla correspondiente de las horas laborales por semana para evidenciar que el empleado cumple con las 48 horas requeridas por la empresa, en el caso de que no se cumplan las 48 horas, se debe evidenciar el motivo por el cual no se cumplieron las horas.| Jair Stiven Rodriguez | Natalia Barreiro |
