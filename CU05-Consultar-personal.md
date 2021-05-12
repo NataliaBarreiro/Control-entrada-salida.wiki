@@ -11,7 +11,7 @@
 |Requerimiento base| |
 |Precondiciones| |
 |Postcondiciones| |
-|Mockup| | 
+|Mockup|![Mockup05](https://user-images.githubusercontent.com/79289640/118039801-5922f080-b336-11eb-87f5-b37a7733db8e.png)| 
 
 ## Flujo
 
