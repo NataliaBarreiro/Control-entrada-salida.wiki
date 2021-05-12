@@ -1,7 +1,7 @@
 |Código | Nombre corto | Descripción | Prioridad |
 |-----------|----------|-----------|-----------|
 |[CU01](CU01-Parametrizar-horario) | Parametrizar horario | Almacenar un espacio en la pantalla en donde permita parametrizar los horarios base para el personal registrado | Alta |
-|CU02 | Manejar información | Crear un perfil de usuario para registrar la entrada y salida del personal y visitantes | Alta |
+|[CU02](CU02-Manejar-información) | Manejar información | Crear un perfil de usuario para registrar la entrada y salida del personal y visitantes | Alta |
 |CU03 | Acceder al aplicativo | Crear un acceso al aplicativo para validar el usuario y la contraseña  | Alta |
 |CU04 | Crear personal | Almacenar un espacio en donde se puedan ingresar los datos del personal  | Alta |
 |CU05 | Consultar personal | Generar un filtro para consultar el personal con los botones indicados | Alta |
