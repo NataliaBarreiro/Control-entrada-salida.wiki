@@ -1,5 +1,11 @@
 ### Parametrizar horario
 ## Identificación
 
-|Código|
-|Código|
+|Campo|Información|
+|-------|------|
+|Nombre|Parametrizar horario|
+|Descripción|  |
+|Autor| Usuario|
+|Requerimiento base| |
+|Precondiciones| |
+|Postcondiciones| |
