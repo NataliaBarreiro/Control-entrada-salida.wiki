@@ -1,2 +1,0 @@
-* Requerimientos
-* Casos de uso
