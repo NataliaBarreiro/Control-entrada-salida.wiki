@@ -1,0 +1,24 @@
+### Eliminar personal
+## Identificación
+
+|Campo|Información|
+|-------|------|
+|Nombre|Eliminar personal|
+|Descripción|  |
+|Datos entrada| | 
+|Datos salida| | 
+|Actor| Usuario|
+|Requerimiento base| |
+|Precondiciones| |
+|Postcondiciones| |
+|Mockup| | 
+
+## Flujo
+
+|Autor|Sistema|
+|----|----|
+
+## Excepciones
+
+|Caso|Solución|
+|----|----|
