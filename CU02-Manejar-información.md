@@ -8,7 +8,7 @@
 |Datos entrada| | 
 |Datos salida| | 
 |Actor| Usuario|
-|Requerimiento base| |
+|Requerimiento base| RQ02 |
 |Precondiciones| |
 |Postcondiciones| |
 |Mockup| | 
