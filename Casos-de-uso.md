@@ -1,6 +1,6 @@
 |Código | Nombre corto | Descripción | Prioridad |
 |-----------|----------|-----------|-----------|
-|CU01 | Parametrizar horario | Almacenar un espacio en la pantalla en donde permita parametrizar los horarios base para el personal registrado | Alta |
+|[CU01](CU01-Parametrizar-horario) | Parametrizar horario | Almacenar un espacio en la pantalla en donde permita parametrizar los horarios base para el personal registrado | Alta |
 |CU02 | Roles de acceso | Crear un perfil de usuario para registrar la entrada y salida del personal y visitantes | Alta |
 |CU03 | Acceso al aplicativo | Crear un acceso al aplicativo para validar el usuario y la contraseña  | Alta |
 |CU04 | Datos del personal | Almacenar un espacio en donde se puedan ingresar los datos del personal  | Alta |
