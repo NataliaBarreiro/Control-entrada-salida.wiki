@@ -4,8 +4,8 @@
 |[CU02](CU02-Manejar-información) | Manejar información | Crear un perfil de usuario para registrar la entrada y salida del personal y visitantes | Alta |
 |[CU03](CU03-Acceder-al-aplicativo) | Acceder al aplicativo | Crear un acceso al aplicativo para validar el usuario y la contraseña  | Alta |
 |[CU04](CU04-Crear-personal) | Crear personal | Almacenar un espacio en donde se puedan ingresar los datos del personal  | Alta |
-|[CU05]( | Consultar personal | Generar un filtro para consultar el personal con los botones indicados | Alta |
-|CU06 | Editar registro | Generar un botón de edición en donde permitirá cambiar los datos que el usuario necesite exceptuando el número de identificación y la fecha de ingreso a la empresa  | Alta |
+|[CU05](CU05-Consultar-personal) | Consultar personal | Generar un filtro para consultar el personal con los botones indicados | Alta |
+|[CU06]( | Editar registro | Generar un botón de edición en donde permitirá cambiar los datos que el usuario necesite exceptuando el número de identificación y la fecha de ingreso a la empresa  | Alta |
 |CU07 | Eliminar personal | Generar un botón de eliminado en donde permitirá eliminare el usuario, afirmando la petición por medio de un mensaje de confirmación | Alta |
 |CU08 | Validar usuario | Almacenar un espacio en la pantalla que permita seleccionar al usuario si es visitante o personal de la compañía | Alta |
 |CU09 | Almacenar fecha y hora | Generar el ingreso de los datos del visitante en la pantalla | Alta |
