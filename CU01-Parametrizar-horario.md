@@ -5,12 +5,12 @@
 |-------|------|
 |Nombre|Parametrizar horario|
 |Descripción|  |
-|Datos entrada| | 
-|Datos salida| | 
+|Datos entrada| Cargo, hora entrada y hora salida | 
+|Datos salida| N/A | 
 |Actor| Usuario|
 |Requerimiento base| RQ01 |
-|Precondiciones| N/A |
-|Postcondiciones| Se almacena un espacio en la pantalla que permite parametrizar los horarios base para el personal registrado |
+|Precondiciones| Se solicita ingresar los datos requeridos en pantalla. |
+|Postcondiciones| Almacena por medio de un botón la parametrización del cargo, la hora de entrada y la hora de salida. |
 |Mockup|![Mockup01](https://user-images.githubusercontent.com/79289640/118036003-a8b2ed80-b331-11eb-99a2-84b2588b75a1.png) | 
 
 ## Flujo
