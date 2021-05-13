@@ -17,14 +17,14 @@
 
 |Autor|Sistema|
 |----|----|
-|Ingresar cargo | | 
-|Ingresar hora de entrada | | 
-|Ingresar hora de salida | | 
-|Dar clic en el botón "Parametrizar" | 1. Identificar que los campos no estén vacíos. |
-| | 2. Validar el cargo que ingresó el usuario. |
-| | 3. Reconocer que la hora de entrada sea menor que la hora de salida. |
-| | 4. Reconocer que la hora de salida sea mayor que la hora de entrada. |
-|Parametrizar los datos que se solicitaron en pantalla. | | 
+|1. Ingresar cargo | | 
+|2. Ingresar hora de entrada | | 
+|3. Ingresar hora de salida | | 
+|4. Dar clic en el botón "Parametrizar" | 5. Identificar que los campos no estén vacíos. |
+| | 6. Validar el cargo que ingresó el usuario. |
+| | 7. Reconocer que la hora de entrada sea menor que la hora de salida. |
+| | 8. Reconocer que la hora de salida sea mayor que la hora de entrada. |
+|9. Parametrizar los datos que se solicitaron en pantalla. | | 
 
 ## Excepciones
 
