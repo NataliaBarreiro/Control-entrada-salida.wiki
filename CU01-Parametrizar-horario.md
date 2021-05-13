@@ -8,7 +8,7 @@
 |Descripción| Manejar la información del cargo que ejerce el personal, en donde se debe identificar que la hora de entrada sea menor que la hora de salida, para verificar correctamente las horas laborales que cumplió el personal, así mismo, se debe parametrizar la información por medio del botón implementado "Parametrizar". |
 |Datos entrada| Cargo, hora entrada y hora salida | 
 |Datos salida| N/A | 
-|Actor| Usuario|
+|Actor| Jair Stiven Rodríguez|
 |Requerimiento base| RQ01 |
 |Precondiciones| Se solicita ingresar los datos requeridos en pantalla. |
 |Postcondiciones| Almacena por medio de un botón la parametrización del cargo, la hora de entrada y la hora de salida. |
