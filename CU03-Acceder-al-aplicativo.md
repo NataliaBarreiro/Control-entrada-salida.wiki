@@ -3,6 +3,7 @@
 
 |Campo|Información|
 |-------|------|
+|Autor | Natalia Barreiro |
 |Nombre|Acceder al aplicativo|
 |Descripción| Implementar un acceso al aplicativo en donde se debe permitir validar el usuario y su respectiva contraseña, así mismo, se debe validar que los campos que se solicitan sean diligenciados correctamente. |
 |Datos entrada| Usuario, contraseña. | 
