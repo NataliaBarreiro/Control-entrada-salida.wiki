@@ -8,7 +8,7 @@
 |Descripción| Consultar la información del personal que pertenece a la empresa, de este modo, se podrán realizar los respectivos filtros en donde se debe manejar la información como número de identificación y nombre del usuario. |
 |Datos entrada| Número de identificación, nombre de usuario. | 
 |Datos salida| N/A | 
-|Actor| Usuario|
+|Actor| Jair Stiven Rodríguez|
 |Requerimiento base| RQ05 |
 |Precondiciones| Se solicita ingresar los datos requeridos en pantalla.|
 |Postcondiciones| Consultar el personal, para poder dar la opción de editar y eliminar el usuario en donde se mostrará la respectiva tabla en donde se almacena la información del personal asignado, de igual manera, cuenta con un botón para evidenciar los requerimientos de las opciones que se brindan. |
