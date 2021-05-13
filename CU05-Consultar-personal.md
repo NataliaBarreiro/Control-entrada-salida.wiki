@@ -3,6 +3,7 @@
 
 |Campo|Información|
 |-------|------|
+|Autor | Natalia Barreiro |
 |Nombre|Consultar personal|
 |Descripción| Consultar la información del personal que pertenece a la empresa, de este modo, se podrán realizar los respectivos filtros en donde se debe manejar la información como número de identificación y nombre del usuario. |
 |Datos entrada| Número de identificación, nombre de usuario. | 
