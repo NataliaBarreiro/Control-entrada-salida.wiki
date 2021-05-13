@@ -8,7 +8,7 @@
 |Descripción| Según el rol de acceso que se indique en pantalla se muestran las diferentes opciones las cuales el usuario puede realizar al acciones que se le indican como administrador o como usuario. |
 |Datos entrada| Administrador, usuario | 
 |Datos salida| En caso de que la elección del usuario sea administrador, muestra la opción de parametrizar horarios base, generar reportes y parametrizar usuario. Si la elección es usuario, muestra las opciones de crear, consultar, actualizar y eliminar. | 
-|Actor| Usuario|
+|Actor| Jair Stiven Rodríguez|
 |Requerimiento base| RQ02 |
 |Precondiciones| Se solicita indicar el rol de acceso para poder manejar la información del personal. |
 |Postcondiciones| Maneja la información por medio de las diferentes opciones que se brindan como, parametrizar horarios base, generar reportes y parametrizar usuario, crear, consultar, actualizar y eliminar. |
