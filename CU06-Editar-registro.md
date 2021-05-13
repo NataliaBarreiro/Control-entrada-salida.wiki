@@ -3,6 +3,7 @@
 
 |Campo|Información|
 |-------|------|
+|Autor | Natalia Barreiro |
 |Nombre|Editar registro|
 |Descripción|  |
 |Datos entrada| | 
