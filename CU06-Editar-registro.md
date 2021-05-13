@@ -8,7 +8,7 @@
 |Descripción|  |
 |Datos entrada| | 
 |Datos salida| | 
-|Actor| Usuario|
+|Actor| Jair Stiven Rodríguez|
 |Requerimiento base| RQ06 |
 |Precondiciones| |
 |Postcondiciones| |
