@@ -3,11 +3,12 @@
 
 |Campo|Información|
 |-------|------|
+|Autor | Natalia Barreiro |
 |Nombre|Almacenar fecha y hora|
 |Descripción|  |
 |Datos entrada| | 
 |Datos salida| | 
-|Actor| Usuario|
+|Actor| Jair Stiven Rodríguez|
 |Requerimiento base| RQ09 |
 |Precondiciones| |
 |Postcondiciones| |
