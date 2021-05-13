@@ -8,7 +8,7 @@
 |Descripción| Ingresar la información que se solicita para poder realizar el procedimiento de la creación del personal con el que cuenta la empresa, de igual manera, se debe verificar que todos los datos sean diligenciados, debido a que cada campo es de carácter obligatorio, una vez la verificación se haya realizado, se deben almacenar los datos por medio del botón "Crear". |
 |Datos entrada| Nombre completo, número de identificación, edad, cargo, fecha de vinculación, foto, rol a ejecutar.| 
 |Datos salida| N/A| 
-|Actor| Usuario|
+|Actor| Jair Stiven Rodríguez|
 |Requerimiento base| RQ04 |
 |Precondiciones| Se solicita ingresar los datos requeridos en pantalla.|
 |Postcondiciones| Almacena por medio de un botón la creación del personal, implemento los datos como Nombre completo, número de identificación, edad, cargo, fecha de vinculación, foto, rol a ejecutar. |
