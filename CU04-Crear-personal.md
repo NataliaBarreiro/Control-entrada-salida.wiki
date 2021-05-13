@@ -3,6 +3,7 @@
 
 |Campo|Información|
 |-------|------|
+|Autor | Natalia Barreiro |
 |Nombre|Crear personal|
 |Descripción| Ingresar la información que se solicita para poder realizar el procedimiento de la creación del personal con el que cuenta la empresa, de igual manera, se debe verificar que todos los datos sean diligenciados, debido a que cada campo es de carácter obligatorio, una vez la verificación se haya realizado, se deben almacenar los datos por medio del botón "Crear". |
 |Datos entrada| Nombre completo, número de identificación, edad, cargo, fecha de vinculación, foto, rol a ejecutar.| 
