@@ -8,7 +8,7 @@
 |Descripción| Implementar un acceso al aplicativo en donde se debe permitir validar el usuario y su respectiva contraseña, así mismo, se debe validar que los campos que se solicitan sean diligenciados correctamente. |
 |Datos entrada| Usuario, contraseña. | 
 |Datos salida| N/A | 
-|Actor| Usuario|
+|Actor| Jair Stiven Rodríguez|
 |Requerimiento base| RQ03 |
 |Precondiciones| Se solicita ingresar los datos requeridos en pantalla. |
 |Postcondiciones| Valida por medio de un botón el usuario y la contraseña diligenciados. |
