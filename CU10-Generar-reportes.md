@@ -3,11 +3,12 @@
 
 |Campo|Información|
 |-------|------|
+|Autor | Natalia Barreiro |
 |Nombre|Generar reportes|
 |Descripción|  |
 |Datos entrada| | 
 |Datos salida| | 
-|Actor| Usuario|
+|Actor| Jair Stiven Rodríguez|
 |Requerimiento base| RQ10 |
 |Precondiciones| |
 |Postcondiciones| |
