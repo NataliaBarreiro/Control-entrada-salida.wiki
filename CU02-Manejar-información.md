@@ -3,13 +3,14 @@
 
 |Campo|Información|
 |-------|------|
+|Autor | Natalia Barreiro |
 |Nombre|Manejar información|
-|Descripción|  |
-|Datos entrada| | 
-|Datos salida| | 
+|Descripción| Según el rol de acceso que se indique en pantalla se muestran las diferentes opciones las cuales el usuario puede realizar al acciones que se le indican como administrador o como usuario. |
+|Datos entrada| Administrador, usuario | 
+|Datos salida| En caso de que la elección del usuario sea administrador, muestra la opción de parametrizar horarios base, generar reportes y parametrizar usuario. Si la elección es usuario, muestra las opciones de crear, consultar, actualizar y eliminar. | 
 |Actor| Usuario|
 |Requerimiento base| RQ02 |
-|Precondiciones| |
+|Precondiciones|   |
 |Postcondiciones| |
 |Mockup| ![Mockup02](https://user-images.githubusercontent.com/79289640/118037261-37743a00-b333-11eb-9482-626981866e5b.png) |
 | | ![Mockup02 1](https://user-images.githubusercontent.com/79289640/118037603-b1a4be80-b333-11eb-9f0c-3237a8fc1a78.png) | 
