@@ -3,3 +3,4 @@
 * [Proyecto Software control Entrada/Salida](Home)
 * [Requerimientos](Requerimientos)
 * [Casos de uso](Casos-de-uso)
+* [Diagrama casos de uso](Diagrama-casos-de-uso)
