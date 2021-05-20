@@ -4,4 +4,4 @@
 * [Requerimientos](Requerimientos)
 * [Casos de uso](Casos-de-uso)
 * [Diagrama casos de uso](Diagrama-casos-de-uso)
-* [Diagrama de clases](Diagrama-de-clases)
+* [Diagrama de conceptos](Diagrama-de-conceptos)
