@@ -6,7 +6,7 @@
 |Autor | Natalia Barreiro |
 |Nombre|Generar reportes|
 |Descripción| Generar reportes de turnos por persona  |
-|Datos entrada| Número de identificación, fecha de inicio, fecha finalización, fecha hora de ingreso, fecha hora de salida, horas trabajadas, horas no trabajadas. | 
+|Datos entrada| Número de identificación, fecha de inicio, fecha finalización, fecha hora de ingreso, hora de salida, horas trabajadas, horas no trabajadas. | 
 |Datos salida| N/A | 
 |Actor| Jair Stiven Rodríguez|
 |Requerimiento base| RQ10 |
