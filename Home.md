@@ -1,4 +1,4 @@
-*** Proyecto Control Entrada/Salida ***
+## Proyecto Control Entrada/Salida 
 
 |Requerimientos | Version |
 |---------------|---------|
@@ -6,3 +6,4 @@
 |Base de datos | SqLite |
 |Maven | 2.0 |
 |Spring | 2.4 |
+
