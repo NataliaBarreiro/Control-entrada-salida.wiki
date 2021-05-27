@@ -10,5 +10,5 @@
 |[CU08](CU08-Validar-usuario) | Validar usuario | Almacenar un espacio en la pantalla que permita seleccionar al usuario si es visitante o personal de la compañía | Alta | Finalizado |
 |[CU09](CU09-Almacenar-fecha-y-hora) | Almacenar fecha y hora | Generar el ingreso de los datos del visitante en la pantalla | Media | -- |
 |[CU10](CU10-Generar-reportes) | Generar reportes | Almacenar los datos requeridos por el usuario para el filtro requerido, así generando el reporte deseado por medio de una tabla | Media | En proceso |
-|[CU11](CU11-Modificar-datos) | Modificar datos| Mostrar los datos requeridos en pantalla para poder generar la modificación que se desea | Media | -- |
+|[CU11](CU11-Modificar-datos) | Modificar datos| Mostrar los datos requeridos en pantalla para poder generar la modificación que se desea | Media | Finalizado |
 |[CU12](CU12-Generar-tabla) | Generar tabla| Generar tabla correspondiente a las 48 horas laborales que se deben cumplir por personal de la empresa | Media | --| 
